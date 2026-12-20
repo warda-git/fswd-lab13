@@ -1,0 +1,10 @@
+body { font-family: Arial, sans-serif; background: #fff; }
+.green { color: #18b765; }
+.btn-green { background: #18b765; color: white; border: none; }
+.btn-green:hover { background: #109650; color: white; }
+.hero { background: linear-gradient(120deg, #eafff0, #fff); }
+.hero-box { background: #212529; color: white; }
+.product-picture { background: #ecfbf1; font-size: 65px; }
+.product-card { border-radius: 15px; overflow: hidden; transition: .2s; }
+.product-card:hover { transform: translateY(-5px); }
+.card { border-radius: 15px; }
